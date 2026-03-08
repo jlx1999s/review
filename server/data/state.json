@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "id": "70f3693f-20e5-4db6-a1c2-706c69e6900e",
+      "title": "agent",
+      "prompt": "agent",
+      "answer": "答案",
+      "tags": [],
+      "company": "通用",
+      "role": "前端工程师",
+      "difficulty": "中级",
+      "archivedAt": "2026-03-08T04:08:29.854Z",
+      "createdAt": "2026-03-08T04:08:29.854Z",
+      "updatedAt": "2026-03-08T04:08:37.527Z"
+    },
+    {
+      "id": "dfc0c283-7a9a-4343-b726-3fd2255ab539",
+      "title": "t",
+      "prompt": "t",
+      "answer": "t",
+      "tags": [],
+      "company": "通用",
+      "role": "前端工程师",
+      "difficulty": "中级",
+      "archivedAt": "2026-03-08T04:08:16.233Z",
+      "createdAt": "2026-03-08T04:08:16.233Z",
+      "updatedAt": "2026-03-08T04:08:16.233Z"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "6409c251-9340-4939-9ae5-d7846e04781c",
+      "questionId": "70f3693f-20e5-4db6-a1c2-706c69e6900e",
+      "front": "agent",
+      "back": "答案",
+      "type": "概念卡",
+      "createdAt": "2026-03-08T04:08:29.854Z"
+    },
+    {
+      "id": "f9d65f12-dc55-4ccb-aae4-df3b13fa940c",
+      "questionId": "dfc0c283-7a9a-4343-b726-3fd2255ab539",
+      "front": "t",
+      "back": "t",
+      "type": "概念卡",
+      "createdAt": "2026-03-08T04:08:16.233Z"
+    }
+  ],
+  "reviewMap": {
+    "f9d65f12-dc55-4ccb-aae4-df3b13fa940c": {
+      "cardId": "f9d65f12-dc55-4ccb-aae4-df3b13fa940c",
+      "dueAt": "2026-03-08T04:08:16.233Z",
+      "interval": 0,
+      "repetition": 0,
+      "ease": 2.5,
+      "lastReviewedAt": null,
+      "totalReviews": 0
+    },
+    "6409c251-9340-4939-9ae5-d7846e04781c": {
+      "cardId": "6409c251-9340-4939-9ae5-d7846e04781c",
+      "dueAt": "2026-03-08T04:08:29.854Z",
+      "interval": 0,
+      "repetition": 0,
+      "ease": 2.5,
+      "lastReviewedAt": null,
+      "totalReviews": 0
+    }
+  },
+  "attempts": []
+}
